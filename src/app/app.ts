@@ -24,7 +24,8 @@ export class App {
     'HTML and CSS',
     'JavaScript',
     'TypeScript',
-    'Angular'
+    'Angular',
+    'Responsive Design'
   ];
 
   proficiencies: Proficiency[] = [
