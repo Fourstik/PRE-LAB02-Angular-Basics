@@ -1,9 +1,12 @@
+/* Global styles: apply to every component in the application. */
 body {
-  background:
-    radial-gradient(circle at 15% 20%, rgba(57, 255, 20, 0.15), transparent 40%),
-    radial-gradient(circle at 85% 80%, rgba(57, 255, 20, 0.10), transparent 40%),
-    linear-gradient(135deg, #0b0d12, #0f2a1a, #0b1a2a, #0b0d12);
-  background-size: auto, auto, 400% 400%;
+  margin: 0;
+  min-height: 100vh;
+  color: #f0f4f8;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  background: linear-gradient(135deg, #0b0d12, #0f2a1a, #0b1a2a, #0b0d12);
+  background-size: 400% 400%;
   animation: bgShift 18s ease infinite;
 }
 
@@ -15,4 +18,36 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   body { animation: none; }
+}
+
+section {
+  margin: 26px 0;
+}
+
+/* Page container, shared by every routed page. */
+.resume {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px;
+  color: #f0f4f8;
+  background-color: #12141a;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(57, 255, 20, 0.15);
+}
+
+/* Shared heading style, used by several components. */
+.section-title {
+  color: #39FF14;
+  border-bottom: 1px solid #2a2f3d;
+  padding-bottom: 6px;
+  text-transform: uppercase;
+  font-size: 1.15rem;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 600px) {
+  .resume {
+    margin: 12px;
+    padding: 18px;
+  }
 }
