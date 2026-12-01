@@ -8,7 +8,7 @@ import { Component } from '@angular/core';
   styleUrl: './profile-card.css'
 })
 export class ProfileCard {
-  bio = 'Passionate 3rd-year Information Technology student specializing in Web Development. Driven by creating sleek, modern UI/UX design systems and writing clean backend architectures.';
+  bio = 'Passionate 3rd-year Information Technology student specializing in Web Development. Driven by creating clean, user-friendly, and modern UI/UX design systems.';
 
   // 3 Technical Categories (Fulfills Pre-Lab requirement)
   techCategories = [
